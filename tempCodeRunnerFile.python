@@ -1,0 +1,11 @@
+import matplotlib.pyplot as plt
+x= ["Group A", "Group B", "Group C", "Group D"] # x cord
+y1 = [10, 20, 20, 40] 
+y2 = [20, 30, 25, 30] # y cord
+plt.bar(x,y1, label="Product A")
+plt.bar(x,y2, label="Product B", side="bottom")
+plt.xlabel("Group")
+plt.ylabel("Sales")
+plt.title("Stacked Bar Graph")
+plt.legend()
+plt.show()
